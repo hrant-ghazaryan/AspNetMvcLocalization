@@ -121,6 +121,10 @@
     <value>Contact</value>
     <comment>Contact</comment>
   </data>
+  <data name="English" xml:space="preserve">
+    <value>English</value>
+    <comment>English</comment>
+  </data>
   <data name="Hello" xml:space="preserve">
     <value>Hello</value>
     <comment>Hello</comment>

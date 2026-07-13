@@ -121,6 +121,10 @@
     <value>Կոնտակտ</value>
     <comment>Contact</comment>
   </data>
+  <data name="English" xml:space="preserve">
+    <value>Անգլերեն</value>
+    <comment>English</comment>
+  </data>
   <data name="Hello" xml:space="preserve">
     <value>Բարև</value>
     <comment>Hello</comment>

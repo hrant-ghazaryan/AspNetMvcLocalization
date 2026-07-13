@@ -1,0 +1,31 @@
+﻿@model Result
+@{
+    Layout = null;
+}
+
+<!Doctype html>
+<html>
+    <head>
+        <title>Routing</title>
+        <link rel="stylesheet" asp-href-include="lib/bootstrap/dist/css/*.min.css"/></>
+    </head>
+    <body class="bg-body">
+        <table class="table table-bordered table-striped">
+            <tr>
+                <th>Controller:</th>
+                <th>@Model.Controller:</th>
+            </tr>
+        <tr>
+            <th>Action::</th>
+            <th>@Model.Action:</th>
+        </tr>
+        @foreach(var key in Model.Data.Keys)
+        {
+            <tr>
+                <th>@key:</th>
+                <th>@Model.Data[key]</th>
+            </tr>
+        }
+        </table>
+    </body>
+</html>

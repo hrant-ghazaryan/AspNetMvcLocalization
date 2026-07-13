@@ -6,7 +6,7 @@ using System.Globalization;
 var builder = WebApplication.CreateBuilder(args);
 
 // Add services to the container.
-builder.Services.AddLocalization(options => options.ResourcesPath = "Resouces");
+builder.Services.AddLocalization(options => options.ResourcesPath = "Resources");
 builder.Services.AddControllersWithViews().
     AddViewLocalization(LanguageViewLocationExpanderFormat.Suffix).
     AddDataAnnotationsLocalization();
