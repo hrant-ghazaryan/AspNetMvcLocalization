@@ -10,9 +10,14 @@ public class HomeController(IStringLocalizer<HomeController> localizer, ILogger<
     private readonly IStringLocalizer<HomeController> _localizer = localizer;
     private readonly ILogger<HomeController> _logger = logger;
 
+    private string[] data =
+    {
+        "Toyota Camry", "Mazerati"
+    };
+
     public IActionResult Index()
     {
-        return View();
+        return View(data);
     }
 
     public IActionResult Privacy()

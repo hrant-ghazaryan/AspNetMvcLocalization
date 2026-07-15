@@ -1,0 +1,28 @@
+﻿@model Car[]
+
+@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <title>WebAppAreas</title>
+    <link rel="stylesheet" asp-href-include="lib/bootstrap/dist/css/*.min.css" />
+</head>
+<body>
+    <table class="d-lg-table table-bordered table table-striped">
+        <tr>
+            <th>Name</th>
+            <th>Price</th>
+        </tr>
+        @foreach (var car in Model)
+        {
+            <tr>
+                <td>@car.Name</td>
+                <td>@car.Name</td>
+            </tr>
+        }
+    </table>
+</body>
+</html>
