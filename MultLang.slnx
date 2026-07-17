@@ -1,3 +1,4 @@
 <Solution>
   <Project Path="MultLang/MultLang.csproj" />
+  <Project Path="ViewAppComonent/ViewAppComonent.csproj" Id="3bb39dbc-60ec-43fd-bcaa-3305211f135d" />
 </Solution>
